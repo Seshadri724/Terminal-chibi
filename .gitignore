@@ -1,0 +1,22 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Companion State/Memory
+.codex_companion.json
+
+# Built standalone application
+codex.pyz
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

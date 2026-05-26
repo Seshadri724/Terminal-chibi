@@ -1,0 +1,227 @@
+# MARK-I Stage (16x16 pixels)
+# Programmatically generated - Doraemon Redesign
+
+PALETTE = {
+    '.': None,              # Transparent
+    'b': (0, 150, 240),     # Doraemon Blue
+    'w': (255, 255, 255),   # White (face, tummy, hands/feet)
+    'r': (230, 30, 30),     # Red (collar, nose)
+    'y': (255, 215, 0),     # Yellow (bell)
+    'k': (10, 10, 10),      # Black (whiskers, eyes)
+    'g': (255, 215, 0),     # Gold Halo/Glow
+    'c': (0, 255, 220),     # Glowing Cyan Wings
+}
+
+SPRITES = {
+    'palette': PALETTE,
+    'idle': [
+        [
+            '......bbbb......',
+            '....bbbbbbbb....',
+            '...bbbbbbbbbb...',
+            '..bbwwwwwwwwbb..',
+            '.bbwwkkwwkkwwbb.',
+            '.bbwwkkwwkkwwbb.',
+            'bbwwwwwrrwwwwwbb',
+            'bbwkwwwwwwwwkwbb',
+            'bbwwkwwwwwwkwwbb',
+            '.bbwwkkkkkkwwbb.',
+            '..bbwwwwwwwwbb..',
+            '...rrrrrrrrrr...',
+            '....bwwyywwb....',
+            '...bbwwwwwwbb...',
+            '..wbbwbbbbwbww..',
+            '...ww......ww...'
+        ],
+        [
+            '................',
+            '......bbbb......',
+            '....bbbbbbbb....',
+            '...bbbbbbbbbb...',
+            '..bbwwwwwwwwbb..',
+            '.bbwwkkwwkkwwbb.',
+            '.bbwwkkwwkkwwbb.',
+            'bbwwwwwrrwwwwwbb',
+            'bbwkwwwwwwwwkwbb',
+            'bbwwkwwwwwwkwwbb',
+            '.bbwwkkkkkkwwbb.',
+            '..bbwwwwwwwwbb..',
+            '...rrrrrrrrrr...',
+            '....bwwyywwb....',
+            '...bbwwwwwwbb...',
+            '..www......www..'
+        ]
+    ],
+    'blink': [
+        [
+            '......bbbb......',
+            '....bbbbbbbb....',
+            '...bbbbbbbbbb...',
+            '..bbwwwwwwwwbb..',
+            '.bbwwwwwwwwwwbb.',
+            '.bbwwwwwwwwwwbb.',
+            'bbwwwwwrrwwwwwbb',
+            'bbwkwwwwwwwwkwbb',
+            'bbwwkwwwwwwkwwbb',
+            '.bbwwkkkkkkwwbb.',
+            '..bbwwwwwwwwbb..',
+            '...rrrrrrrrrr...',
+            '....bwwyywwb....',
+            '...bbwwwwwwbb...',
+            '..wbbwbbbbwbww..',
+            '...ww......ww...'
+        ]
+    ],
+    'wave': [
+        [
+            '......bbbb......',
+            '....bbbbbbbb....',
+            '...bbbbbbbbbb...',
+            '..bbwwwwwwwwbb..',
+            '.bbwwkkwwkkwwbb.',
+            '.bbwwkkwwkkwwbb.',
+            'bbwwwwwrrwwwwwbb',
+            'bbwkwwwwwwwwkwbb',
+            'bbwwkwwwwwwkwwbb',
+            '.bbwwkkkkkkwwbb.',
+            '.wwbbwwwwwwwwbb.',
+            '..w.rrrrrrrrrr..',
+            '....bwwyywwb....',
+            '...bbwwwwwwbb...',
+            '..bbwbbbbwbww...',
+            '...ww......ww...'
+        ],
+        [
+            '......bbbb......',
+            '....bbbbbbbb....',
+            '...bbbbbbbbbb...',
+            '..bbwwwwwwwwbb..',
+            '.bbwwkkwwkkwwbb.',
+            '.bbwwkkwwkkwwbb.',
+            'bbwwwwwrrwwwwwbb',
+            'bbwkwwwwwwwwkwbb',
+            'bbwwkwwwwwwkwwbb',
+            '.bbwwkkkkkkwwbb.',
+            '.bbwwwwwwwwbbww.',
+            '..rrrrrrrrrr.w..',
+            '....bwwyywwb....',
+            '...bbwwwwwwbb...',
+            '...wbbwbbbbwb...',
+            '...ww......ww...'
+        ]
+    ],
+    'think': [
+        [
+            '......bbbb......',
+            '....bbbbbbbb....',
+            '...bbbbbbbbbb...',
+            '..bbwwwwwwwwbb..',
+            '.bbwwkkwwkkwwbb.',
+            '.bbwwkkwwkkwwbb.',
+            'bbwwwwwrrwwwwwbb',
+            'bbwkwwwwwwwwkwbb',
+            'bbwwkwwwwwwkwwbb',
+            '.bbwwkkkkkkwwbb.',
+            '..bbwwwwwwwwbb..',
+            '...rrrrrrrrrr...',
+            '....bwwyywwb....',
+            '...bbwwwwwwbb...',
+            '.wbbwbbbbwbww.y.',
+            '...ww......ww...'
+        ],
+        [
+            '......bbbb......',
+            '..bbbbbbbb..y...',
+            '...bbbbbbbbbb...',
+            '..bbwwwwwwwwbb..',
+            '.bbwwkkwwkkwwbb.',
+            '.bbwwkkwwkkwwbb.',
+            'bbwwwwwrrwwwwwbb',
+            'bbwkwwwwwwwwkwbb',
+            'bbwwkwwwwwwkwwbb',
+            '.bbwwkkkkkkwwbb.',
+            '..bbwwwwwwwwbb..',
+            '...rrrrrrrrrr...',
+            '....bwwyywwb....',
+            '...bbwwwwwwbb...',
+            '..wbbwbbbbwbww..',
+            '...ww......ww...'
+        ]
+    ],
+    'sleep': [
+        [
+            '......bbbb......',
+            '....bbbbbbbb....',
+            '...bbbbbbbbbb...',
+            '..bbwwwwwwwwbb..',
+            '.bbwwwwwwwwwwbb.',
+            '.bbwwwwwwwwwwbb.',
+            'bbwwwwwrrwwwwwbb',
+            'bbwkwwwwwwwwkwbb',
+            'bbwwkwwwwwwkwwbb',
+            '.bbwwkkkkkkwwbb.',
+            '..bbwwwwwwwwbb..',
+            '...rrrrrrrrrr...',
+            '....bwwyywwb....',
+            '...bbwwwwwwbb...',
+            '..wbbwbbbbwbww..',
+            '...ww......ww...'
+        ],
+        [
+            '................',
+            '......bbbb......',
+            '....bbbbbbbb....',
+            '...bbbbbbbbbb...',
+            '..bbwwwwwwwwbb..',
+            '.bbwwwwwwwwwwbb.',
+            '.bbwwwwwwwwwwbb.',
+            'bbwwwwwrrwwwwwbb',
+            'bbwkwwwwwwwwkwbb',
+            'bbwwkwwwwwwkwwbb',
+            '.bbwwkkkkkkwwbb.',
+            '..bbwwwwwwwwbb..',
+            '...rrrrrrrrrr...',
+            '....bwwyywwb....',
+            '...bbwwwwwwbb...',
+            '..wbbwbbbbwbww..'
+        ]
+    ],
+    'react': [
+        [
+            '......bbbb......',
+            '....bbbbbbbb....',
+            '...bbbbbbbbbb...',
+            '..bbwwwwwwwwbb..',
+            '.bbwwkkwwkkwwbb.',
+            '.bbwwkkwwkkwwbb.',
+            'bbwwwwwrrwwwwwbb',
+            'bbwkwwwwwwwwkwbb',
+            'bbwwkkkkkkkkwwbb',
+            '.bbwkkkkkkkkwbb.',
+            '..bbkkkkkkkkbb..',
+            '...rrrrrrrrrr...',
+            '....bwwyywwb....',
+            '...bbwwwwwwbb...',
+            '..wbbwbbbbwbww..',
+            '...ww......ww...'
+        ],
+        [
+            '......bbbb......',
+            '....bbbbbbbb....',
+            '...bbbbbbbbbb...',
+            '..bbwwwwwwwwbb..',
+            '.bbwwkkwwkkwwbb.',
+            '.bbwwkkwwkkwwbb.',
+            'bbwwwwwrrwwwwwbb',
+            'bbwkwwwwwwwwkwbb',
+            'bbwwkkkkkkkkwwbb',
+            '.bbwkkkkkkkkwbb.',
+            '..bbkkkkkkkkbb..',
+            '...rrrrrrrrrr...',
+            '....bwwyywwb....',
+            '...bbwwwwwwbb...',
+            '.wwbbwbbbbwbww..',
+            '.ww..........ww.'
+        ]
+    ],
+}
