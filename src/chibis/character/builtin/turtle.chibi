@@ -1,0 +1,692 @@
+{
+  "meta": {
+    "name": "turtle",
+    "display_name": "Turtle",
+    "author": "Terminal Chibis",
+    "version": "1.0.0",
+    "description": "A slow and steady green turtle that loves quiet coding sessions.",
+    "tags": [
+      "turtle",
+      "green",
+      "starter",
+      "cute"
+    ]
+  },
+  "stages": {
+    "PROTO": {
+      "grid_size": 8,
+      "glow_color": [
+        34,
+        197,
+        94
+      ],
+      "palette": {
+        ".": null,
+        "g": [
+          34,
+          197,
+          94
+        ],
+        "d": [
+          21,
+          128,
+          61
+        ],
+        "b": [
+          120,
+          113,
+          108
+        ],
+        "w": [
+          255,
+          255,
+          255
+        ],
+        "k": [
+          0,
+          0,
+          0
+        ],
+        "r": [
+          239,
+          68,
+          68
+        ]
+      },
+      "animations": {
+        "idle": [
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b..b  "
+          ]
+        ],
+        "blink": [
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdkkkdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ]
+        ],
+        "wave": [
+          [
+            "  g.....",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ]
+        ],
+        "think": [
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ]
+        ],
+        "sleep": [
+          [
+            "........",
+            "  ....  ",
+            "  gggg  ",
+            " gddddg ",
+            " gddddg ",
+            "  bbbb  ",
+            "  ....  ",
+            "  ....  "
+          ]
+        ],
+        "react": [
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "ggrrrggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ]
+        ]
+      }
+    },
+    "MARK-I": {
+      "grid_size": 8,
+      "glow_color": [
+        6,
+        182,
+        212
+      ],
+      "palette": {
+        ".": null,
+        "g": [
+          6,
+          182,
+          212
+        ],
+        "d": [
+          8,
+          145,
+          178
+        ],
+        "b": [
+          120,
+          113,
+          108
+        ],
+        "w": [
+          255,
+          255,
+          255
+        ],
+        "k": [
+          0,
+          0,
+          0
+        ],
+        "r": [
+          239,
+          68,
+          68
+        ]
+      },
+      "animations": {
+        "idle": [
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b..b  "
+          ]
+        ],
+        "blink": [
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdkkkdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ]
+        ],
+        "wave": [
+          [
+            "  g.....",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ]
+        ],
+        "think": [
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ]
+        ],
+        "sleep": [
+          [
+            "........",
+            "  ....  ",
+            "  gggg  ",
+            " gddddg ",
+            " gddddg ",
+            "  bbbb  ",
+            "  ....  ",
+            "  ....  "
+          ]
+        ],
+        "react": [
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "ggrrrggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ]
+        ]
+      }
+    },
+    "MARK-II": {
+      "grid_size": 8,
+      "glow_color": [
+        168,
+        85,
+        247
+      ],
+      "palette": {
+        ".": null,
+        "g": [
+          168,
+          85,
+          247
+        ],
+        "d": [
+          126,
+          34,
+          206
+        ],
+        "b": [
+          120,
+          113,
+          108
+        ],
+        "w": [
+          255,
+          255,
+          255
+        ],
+        "k": [
+          0,
+          0,
+          0
+        ],
+        "r": [
+          239,
+          68,
+          68
+        ]
+      },
+      "animations": {
+        "idle": [
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b..b  "
+          ]
+        ],
+        "blink": [
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdkkkdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ]
+        ],
+        "wave": [
+          [
+            "  g.....",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ]
+        ],
+        "think": [
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ]
+        ],
+        "sleep": [
+          [
+            "........",
+            "  ....  ",
+            "  gggg  ",
+            " gddddg ",
+            " gddddg ",
+            "  bbbb  ",
+            "  ....  ",
+            "  ....  "
+          ]
+        ],
+        "react": [
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "ggrrrggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ]
+        ]
+      }
+    },
+    "ASCENDED": {
+      "grid_size": 8,
+      "glow_color": [
+        234,
+        179,
+        8
+      ],
+      "palette": {
+        ".": null,
+        "g": [
+          234,
+          179,
+          8
+        ],
+        "d": [
+          161,
+          98,
+          7
+        ],
+        "b": [
+          120,
+          113,
+          108
+        ],
+        "w": [
+          255,
+          255,
+          255
+        ],
+        "k": [
+          0,
+          0,
+          0
+        ],
+        "r": [
+          239,
+          68,
+          68
+        ]
+      },
+      "animations": {
+        "idle": [
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b..b  "
+          ]
+        ],
+        "blink": [
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdkkkdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ]
+        ],
+        "wave": [
+          [
+            "  g.....",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ]
+        ],
+        "think": [
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ]
+        ],
+        "sleep": [
+          [
+            "........",
+            "  ....  ",
+            "  gggg  ",
+            " gddddg ",
+            " gddddg ",
+            "  bbbb  ",
+            "  ....  ",
+            "  ....  "
+          ]
+        ],
+        "react": [
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "ggrrrggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ],
+          [
+            "........",
+            "  gggg  ",
+            " gggggg ",
+            "gdwkwdgg",
+            "gggggggg",
+            " gddddg ",
+            "  bbbb  ",
+            "  b  b  "
+          ]
+        ]
+      }
+    }
+  },
+  "dialogue": {
+    "greeting_first": "\ud83d\udc22 hello... operator... slow and steady wins the compile...",
+    "greeting_return": "\ud83d\udc22 welcome back... still coding? good...",
+    "greeting_long_absence": "\ud83d\udc22 you were gone... for {days} days... i fell asleep...",
+    "random": [
+      "\ud83d\udc22 take your time... writing good code takes patience.",
+      "\ud83d\udc22 slow down... did you write tests for that?",
+      "\ud83d\udc22 compiler warnings are just suggestions... but solve them anyway.",
+      "\ud83d\udc22 refactoring is like cleaning your shell. Feels good.",
+      "\ud83d\udc22 code is poetry... slow, beautiful poetry.",
+      "\ud83d\udc22 press space to shell jump!",
+      "\ud83d\udc22 *blinks slowly*",
+      "\ud83d\udc22 i like terminals. they don't move too fast."
+    ]
+  }
+}

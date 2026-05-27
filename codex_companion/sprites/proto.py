@@ -1,139 +1,138 @@
 # PROTO Stage (8x8 pixels)
-# Programmatically generated - Doraemon Redesign
+# Cute baby bot
 
 PALETTE = {
     '.': None,              # Transparent
-    'b': (0, 150, 240),     # Doraemon Blue
-    'w': (255, 255, 255),   # White (face, tummy, hands/feet)
-    'r': (230, 30, 30),     # Red (collar, nose)
-    'y': (255, 215, 0),     # Yellow (bell)
-    'k': (10, 10, 10),      # Black (whiskers, eyes)
-    'g': (255, 215, 0),     # Gold Halo/Glow
-    'c': (0, 255, 220),     # Glowing Cyan Wings
+    'k': (40, 44, 52),      # Dark chassis
+    'b': (0, 212, 255),     # Glowing Cyan/Blue Body
+    'w': (255, 255, 255),   # White (Highlights)
+    'e': (0, 255, 180),     # Glowing Mint Green (Eyes)
+    'r': (255, 99, 132),    # Pastel Red (Blush)
+    'y': (255, 204, 0),     # Neon Yellow
 }
 
 SPRITES = {
     'palette': PALETTE,
     'idle': [
         [
-            '..bbbb..',
-            '.bbbbbb.',
-            'bwkwwkwb',
-            'bwwwrwwb',
-            '.wrrrrw.',
-            '..byyb..',
-            '...bb...',
-            '..w..w..'
+            "..bbbb..",
+            ".bbbbbb.",
+            "bwebbewb",
+            "bbbbbbbb",
+            ".bbbbbb.",
+            "..bbbb..",
+            "...bb...",
+            "..b..b.."
         ],
         [
-            '........',
-            '..bbbb..',
-            '.bbbbbb.',
-            'bwkwwkwb',
-            'bwwwrwwb',
-            '.wrrrrw.',
-            '..byyb..',
-            '..w..w..'
+            "........",
+            "..bbbb..",
+            ".bbbbbb.",
+            "bwebbewb",
+            "bbbbbbbb",
+            ".bbbbbb.",
+            "..bbbb..",
+            "..bbbb.."
         ]
     ],
     'blink': [
         [
-            '..bbbb..',
-            '.bbbbbb.',
-            'bwwwwwwb',
-            'bwwwrwwb',
-            '.wrrrrw.',
-            '..byyb..',
-            '...bb...',
-            '..w..w..'
+            "..bbbb..",
+            ".bbbbbb.",
+            "bwbbbbwb",
+            "bbbbbbbb",
+            ".bbbbbb.",
+            "..bbbb..",
+            "...bb...",
+            "..b..b.."
         ]
     ],
     'wave': [
         [
-            '..bbbb..',
-            '.bbbbbb.',
-            'bwkwwkwb',
-            'bwwwrwwb',
-            'wwrrrrw.',
-            '..byyb..',
-            '...bb...',
-            '..w..w..'
+            "..bbbb..",
+            ".bbbbbb.",
+            "bwebbewb",
+            "bbbbbbbb",
+            "ybbbbbb.",
+            ".bbbbbb.",
+            "..bbbb..",
+            "..b..b.."
         ],
         [
-            '..bbbb..',
-            '.bbbbbb.',
-            'bwkwwkwb',
-            'bwwwrwwb',
-            'wrrrrww.',
-            '..byyb..',
-            '...bb...',
-            '..w..w..'
+            "..bbbb.y",
+            ".bbbbbb.",
+            "bwebbewb",
+            "bbbbbbbb",
+            ".bbbbbb.",
+            "..bbbb..",
+            "...bb...",
+            "..b..b.."
         ]
     ],
     'think': [
         [
-            '..bbbb..',
-            '.bbbbbb.',
-            'bwkwwkwb',
-            'bwwwrwwb',
-            '.wrrrrw.',
-            '.byyb.y.',
-            '...bb...',
-            '..w..w..'
+            "..bbbb.y",
+            ".bbbbbb.",
+            "bwbbbewb",
+            "bbbbbbbb",
+            ".bbbbbb.",
+            "..bbbb..",
+            "...bb...",
+            "..b..b.."
         ],
         [
-            '.bbbb.y.',
-            '.bbbbbb.',
-            'bwkwwkwb',
-            'bwwwrwwb',
-            '.wrrrrw.',
-            '..byyb..',
-            '...bb...',
-            '..w..w..'
+            "..bbbb..",
+            ".bbbbbby",
+            "bwebbbwb",
+            "bbbbbbbb",
+            ".bbbbbb.",
+            "..bbbb..",
+            "...bb...",
+            "..b..b.."
         ]
     ],
     'sleep': [
         [
-            '..bbbb..',
-            '.bbbbbb.',
-            'bwwwwwwb',
-            'bwwwrwwb',
-            '.wrrrrw.',
-            '..byyb..',
-            '...bb...',
-            '..w..w..'
+            "..kkkk..",
+            ".kkkkkk.",
+            "kwkkkkwk",
+            "kkkkkkkk",
+            ".kkkkkk.",
+            "..kkkk..",
+            "...kk...",
+            "........"
         ],
         [
-            '........',
-            '..bbbb..',
-            '.bbbbbb.',
-            'bwwwwwwb',
-            'bwwwrwwb',
-            '.wrrrrw.',
-            '..byyb..',
-            '...bb...'
+            "........",
+            "..kkkk..",
+            ".kkkkkk.",
+            "kwkkkkwk",
+            "kkkkkkkk",
+            ".kkkkkk.",
+            "..kkkk..",
+            "...kk..."
         ]
     ],
     'react': [
         [
-            '..bbbb..',
-            '.bbbbbb.',
-            'bwkwwkwb',
-            'bwwkrkwb',
-            '.wrrrrw.',
-            '..byyb..',
-            '..bbbb..',
-            '.w....w.'
+            "..bbbb..",
+            ".bbbbbb.",
+            "bwrrbwrb",
+            "bbbbbbbb",
+            ".brrrb..",
+            "..bbbb..",
+            "..bbbb..",
+            ".b....b."
         ],
         [
-            '.bbbbbb.',
-            'bbbbbbbb',
-            'bwkwwkwb',
-            'bwwkrkwb',
-            '.wrrrrw.',
-            '.bbyybb.',
-            '..bbbb..',
-            'w......w'
+            ".bbbbbb.",
+            "bbbbbbbb",
+            "bwrrbwrb",
+            "bbbbbbbb",
+            ".brrrb..",
+            ".bbbbbb.",
+            "..bbbb..",
+            "b......b"
         ]
-    ],
+    ]
 }

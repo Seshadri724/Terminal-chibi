@@ -1,11 +1,11 @@
-# ⚡ CODEX COMPANION v1.0 ⚡
-### *The Living Terminal Oracle & Chibi Companion*
+# 🐾 Terminal Chibis — The Living Terminal Companion 🐾
+### *A Tamagotchi for Developers — Lives, Reacts, and Grows in Your Shell*
 
 ---
 
-> *"The terminal is not a limitation. It is a canvas painted in light, carved in code, animated by will alone."*
+> *"The terminal is not a limitation. It is a canvas painted in light, carved in code, and animated by your workflow."*
 
-**Codex Companion** is a zero-dependency, cross-platform terminal chibi companion that lives, reacts, and grows in your CLI. Written in native Python 3, it requires no external graphics libraries and runs natively on Windows, macOS, and Linux.
+**Terminal Chibis** is a zero-dependency, production-grade terminal pet platform written in pure Python. It supports cross-platform raw console modes and true 24-bit RGB colors. Watch your chibis run, jump, sleep, and evolve based on how often you visit and interact with them.
 
 ---
 
@@ -30,38 +30,56 @@
 │              ▀   ▀ ▀   ▀                                                     │
 │                                                                              │
 │  [q] quit  [space] jump/interact  [a/d/←→] move  [e] cycle stages            │
+│  Pet: Codex | Stage: PROTO | Mood: NOMINAL                                   │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-## 🔥 Key Features
+## ⚡ Key Features
 
-- 🎨 **24-bit True Color (RGB) Half-Block Renderer**: Utilizes vertical sub-pixel drawing (`▀`, `▄`) to double terminal display resolution.
-- ⚙️ **Cross-Platform CLI Input/Output Engine**: Supports Linux/macOS raw termios modes and native Windows Virtual Console processing via ctypes APIs.
-- 🧠 **Emotional Finite State Machine (FSM)**: Simulates state cycles including `idle`, `blink`, `wave`, `think`, `react`, and automatic `sleep` after 5 minutes of inactivity.
-- 💬 **Speech Bubble System**: Word-wrapped layouts with typewriter letter-printing and blinking terminal cursors.
-- 🕒 **Dynamic Clock Widget**: Displays real-time calendar and clock with 3D drop-shadow borders (`░`, `▒`, `▓`).
-- ✨ **Ambient Particle Engine**: Simulates floaty sparkles that orbit the bot in `ASCENDED` stage and emit bursts on jumps, lands, and evolution triggers.
-- 💾 **Persistent JSON Memory**: Saves visit logs, friendship score, mood multipliers, and timestamp data in `~/.codex_companion.json`.
-- 📦 **Single Executable Bundle**: Packaged into a portable `.pyz` python zipapp archive that runs anywhere.
+- 🎨 **24-bit True Color (RGB) Sub-pixel Rendering**: Utilizes vertical terminal half-blocks (`▀`, `▄`) to display beautiful pixel-art characters directly in raw terminal space.
+- ⚡ **Double-Buffered Render Engine**: Diff-based screen redraws output only modified cells, reducing idle CPU usage to **under 1%**.
+- 🧠 **Dynamic Character Registry**: Automatically scans, discovers, and registers `.chibi` character definitions from user directories (`~/.local/share/chibis/characters/` or project-local `./characters/`).
+- 🏆 **Deep Gamification**: Built-in achievement tracker and visit-streak counter. Unlocking achievements rewards you with unique dialogues, states, and cosmetic unlocks.
+- 💬 **Speech & Notification System**: Supports a typing-animated speech bubble with word wrapping. Integrates external signals via the `say` subcommand.
+- 🕒 **Ambient Particle System**: Orbiting particle vectors and physics-based bursts (jumps, landings, evolution blasts).
+- 🩺 **Diagnostic Doctor Mode**: Built-in CLI health inspector to check terminal capabilities (ANSI, Truecolor, dimensions).
 
 ---
 
-## 🚀 Quick Start
+## 🚀 Installation & Run
 
-Ensure you have **Python 3.8+** installed.
+Terminal Chibis is self-contained and has **zero external dependencies**.
 
-### Option 1: Standalone Execution (Recommended)
-You can directly run the pre-built standalone zipapp executable:
+### Running from source:
+Clone the repository and run as a module:
 ```bash
-python codex.pyz
+python -m chibis
 ```
 
-### Option 2: Module Run
-Run the raw package folder directly:
+### CLI Command List:
 ```bash
-python -m codex_companion
+# Launch default character
+python -m chibis
+
+# Adopt/launch a specific character
+python -m chibis --character neko
+
+# List discovered character packs
+python -m chibis list
+
+# View achievements and progression stats
+python -m chibis achievements
+
+# Show speech bubble message on the running pet
+python -m chibis say "Deploy completed successfully! ✅"
+
+# Perform compatibility diagnostics on the terminal
+python -m chibis doctor
+
+# Show configurations and file location paths
+python -m chibis config
 ```
 
 ---
@@ -70,64 +88,24 @@ python -m codex_companion
 
 | Command | Action | Description |
 |---|---|---|
-| `[q]` | **Quit** | Gracefully restores normal terminal buffer, saves memory state, and exits. |
-| `[Space]` | **Jump / Interact** | Companion performs physics-based jump, wiggles, and types a random dialogue comment. |
-| `[a]` / `[d]` / `[←]` / `[→]` | **Move Left/Right** | Moves companion horizontally. Companion flips to face walking direction. |
-| `[e]` | **Evolution Test** | Manually cycles through the four evolution stages. |
+| `[q]` or `[Ctrl+C]` | **Quit** | Gracefully restores original terminal mode, saves memory state, and exits. |
+| `[Space]` | **Jump / Interact** | Physics-based jump. Wakes up the chibi from sleep, increments friendship, and spawns particles. |
+| `[a]` / `[d]` / `[←]` / `[→]` | **Move Left/Right** | Wiggles and runs horizontally, flipping to face direction of movement. |
+| `[e]` | **Evolution Test** | Manually cycle through evolution stages (`PROTO` → `MARK-I` → `MARK-II` → `ASCENDED`). |
 
 ---
 
-## ⚗️ Evolution Stages
+## 🐾 Built-in Starters
 
-The companion grows and changes shape as the operator runs it:
-
-1. **PROTO** (Visits 0 - 9):
-   - Baby bot (8x8 pixel grid). Very small and simple.
-2. **MARK-I** (Visits 10 - 49):
-   - Growing robot (16x16 pixel grid) equipped with a small receiver antenna.
-3. **MARK-II** (Visits 50 - 199):
-   - Full armored chassis (24x24 pixel grid) featuring shoulder panels and an active thermal core.
-4. **ASCENDED** (Visits >= 200):
-   - Chibi deity (32x32 pixel grid) surrounded by floating wing constructs, a halo, and continuous particle emit streams.
+1. **Codex**: The classic glowing cyber-bot that evolves into a winged chibi deity.
+2. **Neko**: A playful pink kitty that purrs in your terminal and plays on click.
+3. **Turtle**: A slow, quiet green terminal turtle that watches you write code and blinks slowly.
 
 ---
 
-## 📁 Project Structure
+## 📁 Customization & File Paths
 
-```text
-codex_companion/
-│
-├── __init__.py          # Metadata configuration
-├── __main__.py          # Executable entry hook
-├── main.py              # Main loop, physics engine, double-buffer renderer
-├── terminal.py          # OS console configurations and key interceptors
-├── sprite.py            # Half-block conversion algorithms
-├── clock.py             # Calendar clock card rendering
-├── bubble.py            # Word wrapper and typewriter dialog
-├── particles.py         # Particle vector math engine
-│
-└── sprites/             # Sprite grid database
-    ├── __init__.py
-    ├── proto.py         # Baby sprites
-    ├── mark_i.py        # Grown up sprites
-    ├── mark_ii.py       # Full armored sprites
-    └── ascended.py      # Deity sprites
-```
-
----
-
-## 🛠️ How to Rebuild/Repackage
-
-If you modify sprite grids or logic code, you can rebuild the executable with the automated builder script:
-```bash
-python C:\Users\seshu\.gemini\antigravity-ide\brain\86c7aa34-ad6a-409f-8983-1e0f7d9a7e47\scratch\build_zipapp.py
-```
-This copies the files to a temporary sandbox, inserts the launcher hooks, compiles `codex.pyz`, and cleans the directory layout.
-
----
-
-## 🧙 Wisdom of the Artificer
-
-> *"Profile your frame render time. If you're doing too much in one frame, pre-render. Always restore the terminal on exit - a broken terminal after a crash is the mark of a novice."*
-
-Keep the terminal alive.
+Terminal Chibis adheres to XDG directory specifications:
+- **Configurations**: `~/.config/chibis/config.toml` (XDG_CONFIG_HOME)
+- **Character Saves**: `~/.local/share/chibis/saves/*.json` (XDG_DATA_HOME)
+- **Custom Chibis**: Place `.chibi` character packs in `~/.local/share/chibis/characters/` to register them automatically.
