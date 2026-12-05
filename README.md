@@ -1,4 +1,4 @@
-# ⚡ CODEX COMPANION v1.0 ⚡
+# CODEX COMPANION v1.0 
 ### *The Living Terminal Oracle & Chibi Companion*
 
 ---
@@ -9,7 +9,7 @@
 
 ---
 
-## 📸 Render Layout Preview
+##  Render Layout Preview
 
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
@@ -35,20 +35,20 @@
 
 ---
 
-## 🔥 Key Features
+##  Key Features
 
-- 🎨 **24-bit True Color (RGB) Half-Block Renderer**: Utilizes vertical sub-pixel drawing (`▀`, `▄`) to double terminal display resolution.
-- ⚙️ **Cross-Platform CLI Input/Output Engine**: Supports Linux/macOS raw termios modes and native Windows Virtual Console processing via ctypes APIs.
-- 🧠 **Emotional Finite State Machine (FSM)**: Simulates state cycles including `idle`, `blink`, `wave`, `think`, `react`, and automatic `sleep` after 5 minutes of inactivity.
-- 💬 **Speech Bubble System**: Word-wrapped layouts with typewriter letter-printing and blinking terminal cursors.
-- 🕒 **Dynamic Clock Widget**: Displays real-time calendar and clock with 3D drop-shadow borders (`░`, `▒`, `▓`).
-- ✨ **Ambient Particle Engine**: Simulates floaty sparkles that orbit the bot in `ASCENDED` stage and emit bursts on jumps, lands, and evolution triggers.
-- 💾 **Persistent JSON Memory**: Saves visit logs, friendship score, mood multipliers, and timestamp data in `~/.codex_companion.json`.
-- 📦 **Single Executable Bundle**: Packaged into a portable `.pyz` python zipapp archive that runs anywhere.
+- **24-bit True Color (RGB) Half-Block Renderer**: Utilizes vertical sub-pixel drawing (`▀`, `▄`) to double terminal display resolution.
+- **Cross-Platform CLI Input/Output Engine**: Supports Linux/macOS raw termios modes and native Windows Virtual Console processing via ctypes APIs.
+- **Emotional Finite State Machine (FSM)**: Simulates state cycles including `idle`, `blink`, `wave`, `think`, `react`, and automatic `sleep` after 5 minutes of inactivity.
+- **Speech Bubble System**: Word-wrapped layouts with typewriter letter-printing and blinking terminal cursors.
+- **Dynamic Clock Widget**: Displays real-time calendar and clock with 3D drop-shadow borders (`░`, `▒`, `▓`).
+- **Ambient Particle Engine**: Simulates floaty sparkles that orbit the bot in `ASCENDED` stage and emit bursts on jumps, lands, and evolution triggers.
+- **Persistent JSON Memory**: Saves visit logs, friendship score, mood multipliers, and timestamp data in `~/.codex_companion.json`.
+- **Single Executable Bundle**: Packaged into a portable `.pyz` python zipapp archive that runs anywhere.
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 Ensure you have **Python 3.8+** installed.
 
@@ -66,7 +66,7 @@ python -m codex_companion
 
 ---
 
-## 🎮 Controls
+## Controls
 
 | Command | Action | Description |
 |---|---|---|
@@ -77,7 +77,7 @@ python -m codex_companion
 
 ---
 
-## ⚗️ Evolution Stages
+##  Evolution Stages
 
 The companion grows and changes shape as the operator runs it:
 
@@ -92,7 +92,7 @@ The companion grows and changes shape as the operator runs it:
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 codex_companion/
@@ -116,17 +116,8 @@ codex_companion/
 
 ---
 
-## 🛠️ How to Rebuild/Repackage
 
-If you modify sprite grids or logic code, you can rebuild the executable with the automated builder script:
-```bash
-python C:\Users\seshu\.gemini\antigravity-ide\brain\86c7aa34-ad6a-409f-8983-1e0f7d9a7e47\scratch\build_zipapp.py
-```
-This copies the files to a temporary sandbox, inserts the launcher hooks, compiles `codex.pyz`, and cleans the directory layout.
-
----
-
-## 🧙 Wisdom of the Artificer
+##  Wisdom of the Artificer
 
 > *"Profile your frame render time. If you're doing too much in one frame, pre-render. Always restore the terminal on exit - a broken terminal after a crash is the mark of a novice."*
 
